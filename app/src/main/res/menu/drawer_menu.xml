@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_exercise"
+        android:title="Exercise sessions"/>
+    <item
+        android:id="@+id/nav_weight"
+        android:title="Record weight"/>
+    <item
+        android:id="@+id/nav_changes"
+        android:title="Changes"/>
+    <item
+        android:id="@+id/nav_settings"
+        android:title="Settings"/>
+</menu>

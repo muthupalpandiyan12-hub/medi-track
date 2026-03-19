@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:minimax-algeng-chat-tts-us.oss-us-east-1.aliyuncs.com)",
+      "Bash(./gradlew assembleDebug --no-daemon)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Bash(./gradlew assembleDebug)",
+      "Bash(where java:*)",
+      "Bash(ls -la \"C:/Program Files/Android/Android Studio\"*)",
+      "Bash(export JAVA_HOME=\"C:/Program Files/Android/Android Studio/jbr\")",
+      "Bash(export PATH=\"$JAVA_HOME/bin:$PATH\")",
+      "Read(//c/Users/muthu/AppData/Local/Android/Sdk/**)",
+      "Read(//c/Users/muthu/AndroidStudioProjects/**)"
+    ]
+  }
+}

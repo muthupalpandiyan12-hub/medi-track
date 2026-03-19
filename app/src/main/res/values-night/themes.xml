@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.HealthConnect" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#8B5CF6</item>
+        <item name="colorPrimaryDark">#6366F1</item>
+        <item name="colorAccent">#10B981</item>
+
+        <item name="colorSurface">#1C1B29</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+
+        <item name="android:colorBackground">#0F0F1B</item>
+        <item name="colorOnBackground">#FFFFFF</item>
+
+        <!-- Card styling -->
+        <item name="materialCardViewStyle">@style/Widget.HealthConnect.CardView</item>
+
+    </style>
+
+    <!-- Card Style -->
+    <style name="Widget.HealthConnect.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+</resources>

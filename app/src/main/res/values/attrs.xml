@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="GlowingProgressRing">
+        <attr name="ringColor" format="color" />
+        <attr name="backgroundRingColor" format="color" />
+        <attr name="ringWidth" format="dimension" />
+    </declare-styleable>
+</resources>
